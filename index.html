@@ -10,16 +10,20 @@
 </head>
 <body>
   <main class="wrap">
-    <div class="top">
+    <header class="top">
       <div class="title-row">
-        <h1>Semp Toshiba · Firmwares</h1>
-        <span id="count" class="count"></span>
+        <h1>
+          Semp Toshiba
+          <span class="title-sep" aria-hidden="true">/</span>
+          <span class="title-sub">Firmwares</span>
+        </h1>
+        <span id="count" class="count" aria-live="polite" aria-atomic="true">Carregando…</span>
       </div>
 
       <div class="search-wrap">
-        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="11" cy="11" r="8"></circle>
-          <path d="m21 21-4.3-4.3"></path>
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7.5"></circle>
+          <path d="m20.5 20.5-4.2-4.2"></path>
         </svg>
         <label for="search-input" class="sr-only">Buscar por NE, número de série ou modelo</label>
         <input
@@ -27,31 +31,113 @@
           type="search"
           autocomplete="off"
           spellcheck="false"
-          placeholder="Buscar por NE (923861), nº de série ou modelo (LE4058, 32L2300)..."
-          autofocus
+          placeholder="Buscar por NE, nº de série ou modelo…"
         />
+        <kbd id="search-kbd" class="search-kbd" aria-hidden="true">/</kbd>
+        <button id="clear-btn" type="button" class="clear-btn" aria-label="Limpar busca" hidden>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
       </div>
-    </div>
 
-    <div class="table-wrap">
-      <table class="list-table" aria-label="Lista de firmwares">
-        <thead>
-          <tr>
-            <th class="col-ne">NE</th>
-            <th class="col-model">Modelo</th>
-            <th class="col-usb">Pendrive</th>
-            <th class="col-size">Tamanho</th>
-            <th class="col-dl"><span class="sr-only">Download</span></th>
-          </tr>
-        </thead>
-        <tbody id="results"></tbody>
-      </table>
-    </div>
+      <p class="hint">
+        Confirme os 6 primeiros dígitos do número de série (NE) na etiqueta traseira da TV · Pendrive em FAT32
+      </p>
+    </header>
 
-    <p id="empty-state" class="empty" hidden>Nenhum resultado encontrado.</p>
+    <section class="catalog-card" aria-label="Catálogo de firmwares">
+      <div id="table-wrap" class="table-wrap">
+        <table class="list-table" aria-label="Lista de firmwares">
+          <colgroup>
+            <col class="col-ne" />
+            <col class="col-model" />
+            <col class="col-usb" />
+            <col class="col-size" />
+            <col class="col-dl" />
+          </colgroup>
+          <thead>
+            <tr>
+              <th scope="col" class="th-ne">NE</th>
+              <th scope="col" class="th-model">Modelo</th>
+              <th scope="col" class="th-usb">Pendrive</th>
+              <th scope="col" class="th-size">Tamanho</th>
+              <th scope="col" class="th-dl"><span class="sr-only">Download</span></th>
+            </tr>
+          </thead>
+          <tbody id="results" aria-busy="true">
+            <tr class="skeleton-row" aria-hidden="true">
+              <td><span class="skel skel-ne"></span></td>
+              <td><span class="skel skel-model"></span></td>
+              <td><span class="skel skel-usb"></span></td>
+              <td><span class="skel skel-size"></span></td>
+              <td><span class="skel skel-dl"></span></td>
+            </tr>
+            <tr class="skeleton-row" aria-hidden="true">
+              <td><span class="skel skel-ne"></span></td>
+              <td><span class="skel skel-model skel-model-sm"></span></td>
+              <td><span class="skel skel-usb skel-usb-lg"></span></td>
+              <td><span class="skel skel-size"></span></td>
+              <td><span class="skel skel-dl"></span></td>
+            </tr>
+            <tr class="skeleton-row" aria-hidden="true">
+              <td><span class="skel skel-ne"></span></td>
+              <td><span class="skel skel-model"></span></td>
+              <td><span class="skel skel-usb"></span></td>
+              <td><span class="skel skel-size"></span></td>
+              <td><span class="skel skel-dl"></span></td>
+            </tr>
+            <tr class="skeleton-row" aria-hidden="true">
+              <td><span class="skel skel-ne"></span></td>
+              <td><span class="skel skel-model skel-model-sm"></span></td>
+              <td><span class="skel skel-usb"></span></td>
+              <td><span class="skel skel-size"></span></td>
+              <td><span class="skel skel-dl"></span></td>
+            </tr>
+            <tr class="skeleton-row" aria-hidden="true">
+              <td><span class="skel skel-ne"></span></td>
+              <td><span class="skel skel-model"></span></td>
+              <td><span class="skel skel-usb skel-usb-lg"></span></td>
+              <td><span class="skel skel-size"></span></td>
+              <td><span class="skel skel-dl"></span></td>
+            </tr>
+            <tr class="skeleton-row" aria-hidden="true">
+              <td><span class="skel skel-ne"></span></td>
+              <td><span class="skel skel-model skel-model-sm"></span></td>
+              <td><span class="skel skel-usb"></span></td>
+              <td><span class="skel skel-size"></span></td>
+              <td><span class="skel skel-dl"></span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div id="empty-state" class="state-box" hidden>
+        <svg class="state-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7.5"></circle>
+          <path d="m20.5 20.5-4.2-4.2"></path>
+          <path d="M8.5 11h5"></path>
+        </svg>
+        <p id="empty-title" class="state-title">Nenhum resultado encontrado.</p>
+        <p class="state-desc">Verifique os 6 primeiros dígitos do número de série (NE) ou busque apenas pelo código do modelo.</p>
+        <button id="empty-clear-btn" type="button" class="state-btn">Limpar busca</button>
+      </div>
+
+      <div id="error-state" class="state-box" role="alert" hidden>
+        <svg class="state-icon state-icon-error" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"></circle>
+          <path d="M12 8v4"></path>
+          <path d="M12 16h.01"></path>
+        </svg>
+        <p class="state-title">Não foi possível carregar o catálogo.</p>
+        <p id="error-desc" class="state-desc">Verifique sua conexão e tente novamente.</p>
+        <button id="retry-btn" type="button" class="state-btn">Tentar novamente</button>
+      </div>
+    </section>
 
     <footer class="foot">
-      Confirme os 6 primeiros dígitos do número de série (NE) na etiqueta traseira da TV antes de atualizar · Pendrive em FAT32 · Clique no nome do arquivo USB para copiar
+      Clique no nome do arquivo USB para copiar · Confirme o NE antes de atualizar
     </footer>
   </main>
 

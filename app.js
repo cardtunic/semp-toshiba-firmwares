@@ -1,38 +1,18 @@
 (() => {
   const searchInput = document.getElementById('search-input');
-  const clearBtn = document.getElementById('clear-btn');
-  const statusChips = document.getElementById('status-chips');
-  const usbFilter = document.getElementById('usb-filter');
-  const statsBar = document.getElementById('stats-bar');
+  const countEl = document.getElementById('count');
   const resultsEl = document.getElementById('results');
   const emptyState = document.getElementById('empty-state');
-  const metaLine = document.getElementById('meta-line');
   const toastEl = document.getElementById('toast');
-  const themeToggle = document.getElementById('theme-toggle');
 
   let catalog = [];
-  let activeFilter = 'all';
   let toastTimer = null;
-
-  // Theme persistence
-  const savedTheme = localStorage.getItem('st-theme');
-  if (savedTheme === 'light' || savedTheme === 'dark') {
-    document.documentElement.setAttribute('data-theme', savedTheme);
-  }
-  themeToggle.addEventListener('click', () => {
-    const cur = document.documentElement.getAttribute('data-theme');
-    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-    const isDark = cur ? cur === 'dark' : prefersDark;
-    const next = isDark ? 'light' : 'dark';
-    document.documentElement.setAttribute('data-theme', next);
-    localStorage.setItem('st-theme', next);
-  });
 
   function showToast(msg) {
     toastEl.textContent = msg;
     toastEl.hidden = false;
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => { toastEl.hidden = true; }, 2200);
+    toastTimer = setTimeout(() => { toastEl.hidden = true; }, 1800);
   }
 
   function norm(str) {
@@ -44,7 +24,7 @@
   }
 
   function formatBytes(bytes) {
-    if (!bytes || bytes <= 0) return '';
+    if (!bytes || bytes <= 0) return '—';
     const units = ['B', 'KB', 'MB', 'GB'];
     let i = 0;
     let val = bytes;
@@ -60,8 +40,13 @@
       .replace(/"/g, '&quot;');
   }
 
-  function isAvailable(item) {
-    return Boolean(item.download_url || item.onedrive_available);
+  // Extract only useful extra info from description (omit redundant "TV LED <MODEL>")
+  function extraDesc(item) {
+    const d = (item.description || '').trim();
+    const m = (item.model || '').trim();
+    if (!d) return '';
+    if (d === `TV LED ${m}` || d === `TV LCD ${m}`) return '';
+    return d.replace(m, '').replace(/^TV\s+(LED|LCD)\s+/i, '').trim();
   }
 
   function matchesQuery(item, rawQuery) {
@@ -69,7 +54,6 @@
     const q = rawQuery.trim();
     const digits = q.replace(/\D/g, '');
 
-    // If user typed a full serial number (6+ digits), match NE prefix
     if (digits.length >= 6 && digits.startsWith(item.ne)) {
       return { match: true, serialPrefix: true };
     }
@@ -85,38 +69,25 @@
       item.original_filename,
     ].join(' '));
 
-    const match = tokens.every((t) => haystack.includes(t));
-    return { match, serialPrefix: false };
+    return { match: tokens.every((t) => haystack.includes(t)), serialPrefix: false };
   }
 
   function render() {
     const query = searchInput.value.trim();
-    const usb = usbFilter.value;
-    clearBtn.hidden = !query && !usb && activeFilter === 'all';
-
-    // Update URL query param for shareable searches
-    const params = new URLSearchParams();
-    if (query) params.set('q', query);
-    if (usb) params.set('usb', usb);
-    const qs = params.toString();
-    history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
+    const url = query ? `?q=${encodeURIComponent(query)}` : location.pathname;
+    history.replaceState(null, '', url);
 
     const matched = [];
     for (const item of catalog) {
-      if (activeFilter === 'available' && !isAvailable(item)) continue;
-      if (activeFilter === 'unavailable' && isAvailable(item)) continue;
-      if (usb && item.usb_filename !== usb) continue;
       const m = matchesQuery(item, query);
       if (m.match) matched.push({ item, serialPrefix: m.serialPrefix });
     }
 
-    // Prioritize exact serial/NE prefix matches
     matched.sort((a, b) => Number(b.serialPrefix) - Number(a.serialPrefix));
 
-    const total = catalog.length;
-    statsBar.textContent = matched.length === total
-      ? `Mostrando todos os ${total} registros.`
-      : `${matched.length} de ${total} registros encontrados.`;
+    countEl.textContent = matched.length === catalog.length
+      ? `${catalog.length} arquivos`
+      : `${matched.length} de ${catalog.length}`;
 
     if (matched.length === 0) {
       resultsEl.innerHTML = '';
@@ -126,75 +97,21 @@
 
     emptyState.hidden = true;
     resultsEl.innerHTML = matched.map(({ item, serialPrefix }) => {
-      const avail = isAvailable(item);
-      const primaryUrl = item.download_url || (item.onedrive_available ? item.onedrive_url : '');
-      const primaryLabel = item.download_url
-        ? `Baixar direto${item.size_bytes ? ` (${formatBytes(item.size_bytes)})` : ''}`
-        : (item.onedrive_available ? 'Abrir no OneDrive' : 'Link indisponível');
-
-      const sizeRow = item.size_bytes
-        ? `<div class="meta-item"><span class="meta-label">Tamanho</span><span class="mono-val">${escapeHtml(formatBytes(item.size_bytes))}</span></div>`
-        : '';
-
-      const origFileRow = item.original_filename
-        ? `<div class="meta-item"><span class="meta-label">Pacote</span><span class="mono-val" title="${escapeHtml(item.original_filename)}">${escapeHtml(item.original_filename)}</span></div>`
-        : '';
-
-      const shaRow = item.sha256
-        ? `<div class="meta-item">
-             <span class="meta-label">SHA-256</span>
-             <span class="val-group">
-               <span class="mono-val" title="${escapeHtml(item.sha256)}">${escapeHtml(item.sha256.slice(0, 14))}…</span>
-               <button class="copy-mini" type="button" data-copy="${escapeHtml(item.sha256)}" data-label="SHA-256">Copiar</button>
-             </span>
-           </div>`
-        : '';
-
-      const fallbackBtn = (item.download_url && item.onedrive_url && item.onedrive_available)
-        ? `<a class="btn-secondary" href="${escapeHtml(item.onedrive_url)}" target="_blank" rel="noopener noreferrer">OneDrive</a>`
-        : '';
-
-      const statusClass = avail ? 'status-ok' : 'status-err';
-      const statusText = item.download_url ? 'Hospedado' : (avail ? 'OneDrive OK' : 'Indisponível');
-
+      const extra = extraDesc(item);
       return `
-        <article class="card${serialPrefix ? ' serial-match' : ''}">
-          <div class="card-top">
-            <div>
-              <span class="ne-badge">NE ${escapeHtml(item.ne)}</span>
-              ${serialPrefix ? '<span class="match-pill">Série compatível</span>' : ''}
-              <h2 class="model-title">${escapeHtml(item.model)}</h2>
-            </div>
-            <span class="status-pill ${statusClass}">${statusText}</span>
-          </div>
-
-          <p class="desc">${escapeHtml(item.description)}</p>
-
-          <div class="meta-list">
-            <div class="meta-item">
-              <span class="meta-label">Nome no pendrive</span>
-              <span class="val-group">
-                <span class="mono-val" title="${escapeHtml(item.usb_filename)}">${escapeHtml(item.usb_filename)}</span>
-                <button class="copy-mini" type="button" data-copy="${escapeHtml(item.usb_filename)}" data-label="Nome do arquivo">Copiar</button>
-              </span>
-            </div>
-            ${origFileRow}
-            ${sizeRow}
-            ${shaRow}
-          </div>
-
-          <div class="instructions">
-            <strong>Como atualizar</strong>
-            ${escapeHtml(item.instructions)}
-          </div>
-
-          <div class="card-actions">
-            <a class="btn-primary${primaryUrl ? '' : ' disabled'}" ${primaryUrl ? `href="${escapeHtml(primaryUrl)}" target="_blank" rel="noopener noreferrer"` : 'aria-disabled="true"'}>
-              ${escapeHtml(primaryLabel)}
-            </a>
-            ${fallbackBtn}
-          </div>
-        </article>
+        <tr class="${serialPrefix ? 'serial-match' : ''}">
+          <td class="td-ne ne">${escapeHtml(item.ne)}</td>
+          <td class="td-model">
+            <span class="model-name">${escapeHtml(item.model)}</span>${extra ? `<span class="model-extra">${escapeHtml(extra)}</span>` : ''}
+          </td>
+          <td class="td-usb">
+            <button type="button" class="usb-btn" data-copy="${escapeHtml(item.usb_filename)}" title="Clique para copiar: ${escapeHtml(item.usb_filename)}">${escapeHtml(item.usb_filename)}</button>
+          </td>
+          <td class="td-size size">${escapeHtml(formatBytes(item.size_bytes))}</td>
+          <td class="td-dl dl-cell">
+            <a class="dl-link" href="${escapeHtml(item.download_url)}" title="${escapeHtml(item.original_filename || item.asset_name)}${item.sha256 ? ` · SHA-256: ${item.sha256}` : ''}">Baixar ↓</a>
+          </td>
+        </tr>
       `;
     }).join('');
   }
@@ -202,34 +119,15 @@
   resultsEl.addEventListener('click', async (ev) => {
     const btn = ev.target.closest('[data-copy]');
     if (!btn) return;
-    const val = btn.getAttribute('data-copy');
-    const label = btn.getAttribute('data-label') || 'Texto';
     try {
-      await navigator.clipboard.writeText(val);
-      showToast(`${label} copiado!`);
+      await navigator.clipboard.writeText(btn.dataset.copy);
+      showToast(`Copiado: ${btn.dataset.copy}`);
     } catch {
-      showToast('Não foi possível copiar automaticamente.');
+      showToast('Não foi possível copiar.');
     }
   });
 
   searchInput.addEventListener('input', render);
-  usbFilter.addEventListener('change', render);
-  clearBtn.addEventListener('click', () => {
-    searchInput.value = '';
-    usbFilter.value = '';
-    activeFilter = 'all';
-    statusChips.querySelectorAll('.chip').forEach((c) => c.classList.toggle('active', c.dataset.filter === 'all'));
-    render();
-    searchInput.focus();
-  });
-
-  statusChips.addEventListener('click', (ev) => {
-    const chip = ev.target.closest('.chip');
-    if (!chip) return;
-    activeFilter = chip.dataset.filter;
-    statusChips.querySelectorAll('.chip').forEach((c) => c.classList.toggle('active', c === chip));
-    render();
-  });
 
   fetch('data.json')
     .then((r) => {
@@ -237,29 +135,13 @@
       return r.json();
     })
     .then((payload) => {
-      catalog = payload.items || [];
-      const usbNames = [...new Set(catalog.map((i) => i.usb_filename))].sort();
-      usbNames.forEach((name) => {
-        const opt = document.createElement('option');
-        opt.value = name;
-        opt.textContent = name;
-        usbFilter.appendChild(opt);
-      });
-
-      const meta = payload.meta || {};
-      const parts = [];
-      if (meta.generated_at) parts.push(`Atualizado em ${meta.generated_at}`);
-      if (meta.hosted_count != null) parts.push(`${meta.hosted_count} pacotes únicos hospedados`);
-      if (meta.total_size_bytes) parts.push(`Total: ${formatBytes(meta.total_size_bytes)}`);
-      metaLine.textContent = parts.join(' · ');
-
-      // Restore query params if present
-      const params = new URLSearchParams(location.search);
-      if (params.get('q')) searchInput.value = params.get('q');
-      if (params.get('usb')) usbFilter.value = params.get('usb');
+      // Only show items with a hosted direct download
+      catalog = (payload.items || []).filter((i) => Boolean(i.download_url));
+      const q = new URLSearchParams(location.search).get('q');
+      if (q) searchInput.value = q;
       render();
     })
     .catch((err) => {
-      statsBar.textContent = `Erro ao carregar data.json: ${err.message}`;
+      countEl.textContent = `Erro: ${err.message}`;
     });
 })();

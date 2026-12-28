@@ -1,0 +1,1256 @@
+{
+  "1": {
+    "idx": 1,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LgXXooxs322keZfUl",
+    "status": "downloaded",
+    "filename": "MERGE.bin",
+    "rel_path": "downloads/01/MERGE.bin",
+    "size_bytes": 3605172,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/3256A/MERGE.bin",
+    "nes": [
+      "922210"
+    ],
+    "models": [
+      "LE3256(A)W"
+    ]
+  },
+  "2": {
+    "idx": 2,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LgXNVj75sEewQ181-",
+    "status": "downloaded",
+    "filename": "MERGE.bin",
+    "rel_path": "downloads/02/MERGE.bin",
+    "size_bytes": 3616476,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/4056A/MERGE.bin",
+    "nes": [
+      "922229"
+    ],
+    "models": [
+      "LE4056(A)F"
+    ]
+  },
+  "3": {
+    "idx": 3,
+    "url": "https://1drv.ms/f/s!AqeTTqFKjV2LgVQoepb0AuPrG34O",
+    "status": "downloaded",
+    "filename": "3257inew.zip",
+    "rel_path": "downloads/03/3257inew.zip",
+    "size_bytes": 97591480,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/3257inew",
+    "nes": [
+      "922238"
+    ],
+    "models": [
+      "LE3257I(A)"
+    ]
+  },
+  "4": {
+    "idx": 4,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lh3IjAY32gNHChnFh",
+    "status": "downloaded",
+    "filename": "641358 - SOFTW LE4057I(A) KK V1.0.94.rar",
+    "rel_path": "downloads/04/641358 - SOFTW LE4057I(A) KK V1.0.94.rar",
+    "size_bytes": 97691304,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/641358 - SOFTW LE4057I(A) KK V1.0.94.rar",
+    "nes": [
+      "922247"
+    ],
+    "models": [
+      "LE4057I(A)"
+    ]
+  },
+  "5": {
+    "idx": 5,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lil7UkKJXpfv0W8fL?e=1TSPKc",
+    "status": "downloaded",
+    "filename": "549486 - SOFTW LE2456(A)F BOE V1.0.37.rar",
+    "rel_path": "downloads/05/549486 - SOFTW LE2456(A)F BOE V1.0.37.rar",
+    "size_bytes": 5627307,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/549486 - SOFTW LE2456(A)F BOE V1.0.37.rar",
+    "nes": [
+      "922274"
+    ],
+    "models": [
+      "LE2456(A)F"
+    ]
+  },
+  "6": {
+    "idx": 6,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LgTRGZ2MSpyMXVcRn?e=SAMPsf",
+    "status": "downloaded",
+    "filename": "upgrade.pkg",
+    "rel_path": "downloads/06/upgrade.pkg",
+    "size_bytes": 5883368,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/al800/upgrade.pkg",
+    "nes": [
+      "922309",
+      "920980",
+      "920999",
+      "921024",
+      "921033",
+      "921042",
+      "921051"
+    ],
+    "models": [
+      "40RV800(A)DA",
+      "32AL800(A)DA",
+      "40AL800DA",
+      "32RV800(A)DA",
+      "LE3253(A)DA",
+      "LE4053DA"
+    ]
+  },
+  "7": {
+    "idx": 7,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LgjSrGJFw_lqUjmz1?e=QIz9Hy",
+    "status": "downloaded",
+    "filename": "merge.bin",
+    "rel_path": "downloads/07/merge.bin",
+    "size_bytes": 3609484,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/3250B/merge.bin",
+    "nes": [
+      "922327"
+    ],
+    "models": [
+      "LE3250(B)WDA"
+    ]
+  },
+  "8": {
+    "idx": 8,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lil9mFlb7Km1zRlDj?e=mZK667",
+    "status": "downloaded",
+    "filename": "556547 - SOFTW LE3273(A) SK REL320AH_U100 V.41.zip",
+    "rel_path": "downloads/08/556547 - SOFTW LE3273(A) SK REL320AH_U100 V.41.zip",
+    "size_bytes": 2803220,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/556547 - SOFTW LE3273(A) SK REL320AH_U100 V.41.zip",
+    "nes": [
+      "922461"
+    ],
+    "models": [
+      "LE3273(A)W"
+    ]
+  },
+  "9": {
+    "idx": 9,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LimBroYF2kF5K8cs9?e=sOzIjZ",
+    "status": "downloaded",
+    "filename": "556538 - SOFTW LE3973(A)F SK-S00D V.41.zip",
+    "rel_path": "downloads/09/556538 - SOFTW LE3973(A)F SK-S00D V.41.zip",
+    "size_bytes": 2803433,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/556538 - SOFTW LE3973(A)F SK-S00D V.41.zip",
+    "nes": [
+      "922470"
+    ],
+    "models": [
+      "LE3973(A)F"
+    ]
+  },
+  "10": {
+    "idx": 10,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LimHVyU7kncVxZdlR?e=pd2INX",
+    "status": "downloaded",
+    "filename": "513335 - SOFTW LE3264(A)W TCL V064.zip",
+    "rel_path": "downloads/10/513335 - SOFTW LE3264(A)W TCL V064.zip",
+    "size_bytes": 12756687,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/513335 - SOFTW LE3264(A)W TCL V064.zip",
+    "nes": [
+      "922513",
+      "922755"
+    ],
+    "models": [
+      "LE3264(A)W"
+    ]
+  },
+  "11": {
+    "idx": 11,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lgh9F-3VFua2KDiTq?e=99VGTs",
+    "status": "downloaded",
+    "filename": "MstarUpgrade.bin",
+    "rel_path": "downloads/11/MstarUpgrade.bin",
+    "size_bytes": 49496088,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/3274/MstarUpgrade.bin",
+    "nes": [
+      "922531"
+    ],
+    "models": [
+      "LE3274(A)W"
+    ]
+  },
+  "12": {
+    "idx": 12,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LggwlGHRm5NXyK0Iw",
+    "status": "downloaded",
+    "filename": "MstarUpgrade.bin",
+    "rel_path": "downloads/12/MstarUpgrade.bin",
+    "size_bytes": 49496088,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/3974/MstarUpgrade.bin",
+    "nes": [
+      "922559"
+    ],
+    "models": [
+      "LE3974(A)F"
+    ]
+  },
+  "13": {
+    "idx": 13,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LggF8mnrCBnkxkhGu?e=FCLK9Y",
+    "status": "downloaded",
+    "filename": "3254A.zip",
+    "rel_path": "downloads/13/3254A.zip",
+    "size_bytes": 50479284,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/3254A",
+    "nes": [
+      "922586"
+    ],
+    "models": [
+      "DL3254(A)W"
+    ]
+  },
+  "14": {
+    "idx": 14,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LghztEu2HGC5edq9q?e=bcdPph",
+    "status": "downloaded",
+    "filename": "3954.zip",
+    "rel_path": "downloads/14/3954.zip",
+    "size_bytes": 50544818,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/3954",
+    "nes": [
+      "922595"
+    ],
+    "models": [
+      "DL3954(A)F"
+    ]
+  },
+  "15": {
+    "idx": 15,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LgWx_Enrks4XArOCf?e=5uYfDR",
+    "status": "downloaded",
+    "filename": "2970.zip",
+    "rel_path": "downloads/15/2970.zip",
+    "size_bytes": 2949330,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/2970",
+    "nes": [
+      "922602"
+    ],
+    "models": [
+      "DL2970(A)W"
+    ]
+  },
+  "16": {
+    "idx": 16,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LgXAdJYMhW1ipZbUo?e=OymKdA",
+    "status": "downloaded",
+    "filename": "3270.zip",
+    "rel_path": "downloads/16/3270.zip",
+    "size_bytes": 2949970,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/3270",
+    "nes": [
+      "922611"
+    ],
+    "models": [
+      "DL3270(A)W"
+    ]
+  },
+  "17": {
+    "idx": 17,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LgW7XFjW6nAmVlklk?e=2Y1zIe",
+    "status": "downloaded",
+    "filename": "3970.zip",
+    "rel_path": "downloads/17/3970.zip",
+    "size_bytes": 2950546,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/3970",
+    "nes": [
+      "922620"
+    ],
+    "models": [
+      "DL3970(A)F"
+    ]
+  },
+  "18": {
+    "idx": 18,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LimLqqTKZlVR01PX5?e=p8XWoR",
+    "status": "downloaded",
+    "filename": "556529 - SOFTW LE3973(A)F SK-S05A V.41.zip",
+    "rel_path": "downloads/18/556529 - SOFTW LE3973(A)F SK-S05A V.41.zip",
+    "size_bytes": 2803286,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/556529 - SOFTW LE3973(A)F SK-S05A V.41.zip",
+    "nes": [
+      "922693"
+    ],
+    "models": [
+      "LE3973(A)F"
+    ]
+  },
+  "19": {
+    "idx": 19,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LgVChjxbAjrUoeIyl?e=hNQDxp",
+    "status": "downloaded",
+    "filename": "4056b92.zip",
+    "rel_path": "downloads/19/4056b92.zip",
+    "size_bytes": 60563638,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/4056b92",
+    "nes": [
+      "922764"
+    ],
+    "models": [
+      "LE4056(B)F"
+    ]
+  },
+  "20": {
+    "idx": 20,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LgVN4OmMhgZg-jDQG",
+    "status": "downloaded",
+    "filename": "MstarUpgrade.bin",
+    "rel_path": "downloads/20/MstarUpgrade.bin",
+    "size_bytes": 60563476,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/3256b92/MstarUpgrade.bin",
+    "nes": [
+      "922773"
+    ],
+    "models": [
+      "LE3256(B)W"
+    ]
+  },
+  "21": {
+    "idx": 21,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lgkp5Lo6KXFKMrwWa?e=tyamtH",
+    "status": "downloaded",
+    "filename": "1956.zip",
+    "rel_path": "downloads/21/1956.zip",
+    "size_bytes": 3746754,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/1956",
+    "nes": [
+      "922791"
+    ],
+    "models": [
+      "LE1956(A)W"
+    ]
+  },
+  "22": {
+    "idx": 22,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LiBRRd88EMS2wldBc?e=ukw8YI",
+    "status": "downloaded",
+    "filename": "541943 - SOFTW LE3273(A) SK SEL320 V.41.zip",
+    "rel_path": "downloads/22/541943 - SOFTW LE3273(A) SK SEL320 V.41.zip",
+    "size_bytes": 5371170,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/541943 - SOFTW LE3273(A) SK SEL320 V.41.zip",
+    "nes": [
+      "922853"
+    ],
+    "models": [
+      "LE3273(A)W"
+    ]
+  },
+  "23": {
+    "idx": 23,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LgWr0FKtJgU-Ig_X5?e=cc3RQo",
+    "status": "downloaded",
+    "filename": "dl60.zip",
+    "rel_path": "downloads/23/dl60.zip",
+    "size_bytes": 87244992,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/dl60",
+    "nes": [
+      "922899",
+      "922906",
+      "922915",
+      "922924"
+    ],
+    "models": [
+      "LE3264(B)W",
+      "LE4064(B)F",
+      "DL3260(A)W",
+      "DL3960(A)F"
+    ]
+  },
+  "24": {
+    "idx": 24,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LgXbRRqiqpwHt9dxt?e=V5PTqR",
+    "status": "downloaded",
+    "filename": "3256C.zip",
+    "rel_path": "downloads/24/3256C.zip",
+    "size_bytes": 50806964,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/3256C",
+    "nes": [
+      "922933"
+    ],
+    "models": [
+      "LE3256(C)W"
+    ]
+  },
+  "25": {
+    "idx": 25,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LgXg9XlJQATUGYE_t?e=bHv5p3",
+    "status": "downloaded",
+    "filename": "4056c.zip",
+    "rel_path": "downloads/25/4056c.zip",
+    "size_bytes": 50544820,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/4056c",
+    "nes": [
+      "922942"
+    ],
+    "models": [
+      "LE4056(C)F"
+    ]
+  },
+  "26": {
+    "idx": 26,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LghF0aT4aSobDQ7Jz?e=yC6nCG",
+    "status": "downloaded",
+    "filename": "2970B.zip",
+    "rel_path": "downloads/26/2970B.zip",
+    "size_bytes": 49496246,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/2970B",
+    "nes": [
+      "923068"
+    ],
+    "models": [
+      "DL2970(B)W"
+    ]
+  },
+  "27": {
+    "idx": 27,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lghoy6pUxqkHsBjIr?e=up5Dwb",
+    "status": "downloaded",
+    "filename": "3270B.zip",
+    "rel_path": "downloads/27/3270B.zip",
+    "size_bytes": 49496246,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/3270B",
+    "nes": [
+      "923077"
+    ],
+    "models": [
+      "DL3270(B)W"
+    ]
+  },
+  "28": {
+    "idx": 28,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LgiDD6FQxdLvO2hTj?e=cDyfUn",
+    "status": "downloaded",
+    "filename": "3970b.zip",
+    "rel_path": "downloads/28/3970b.zip",
+    "size_bytes": 49496246,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/3970b",
+    "nes": [
+      "923111"
+    ],
+    "models": [
+      "DL3970(B)F"
+    ]
+  },
+  "29": {
+    "idx": 29,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LiCMUIF9YX_WFX8L7",
+    "status": "downloaded",
+    "filename": "621389 - SW LE1473-TN03.2 V.008 USB.zip",
+    "rel_path": "downloads/29/621389 - SW LE1473-TN03.2 V.008 USB.zip",
+    "size_bytes": 23483239,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/621389 - SW LE1473-TN03.2 V.008 USB.zip",
+    "nes": [
+      "923139"
+    ],
+    "models": [
+      "LE1473(A)W-AC/DC"
+    ]
+  },
+  "30": {
+    "idx": 30,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lh3TIF3wrtXySrdnl",
+    "status": "no_button"
+  },
+  "31": {
+    "idx": 31,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LilkjGoQPfXuBgog4?e=yAfNUn",
+    "status": "downloaded",
+    "filename": "566091 - SW MAIN 32L2300 V32_LG1_598322.zip",
+    "rel_path": "downloads/31/566091 - SW MAIN 32L2300 V32_LG1_598322.zip",
+    "size_bytes": 42844305,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/566091 - SW MAIN 32L2300 V32_LG1_598322.zip",
+    "nes": [
+      "923335"
+    ],
+    "models": [
+      "32L2300"
+    ]
+  },
+  "32": {
+    "idx": 32,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LiGfPPq_RPbqpAlBD",
+    "status": "downloaded",
+    "filename": "569793 - SW MAIN 39L2300 39_CM1_617121.zip",
+    "rel_path": "downloads/32/569793 - SW MAIN 39L2300 39_CM1_617121.zip",
+    "size_bytes": 42854239,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/569793 - SW MAIN 39L2300 39_CM1_617121.zip",
+    "nes": [
+      "923344"
+    ],
+    "models": [
+      "39L2300"
+    ]
+  },
+  "33": {
+    "idx": 33,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LgkS0HS1fr2ZwDQWW?e=jhfyk5",
+    "status": "downloaded",
+    "filename": "2944.zip",
+    "rel_path": "downloads/33/2944.zip",
+    "size_bytes": 50741426,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/2944",
+    "nes": [
+      "923424"
+    ],
+    "models": [
+      "DL2944(A)W"
+    ]
+  },
+  "34": {
+    "idx": 34,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LgjXCimJUH9lP2lic?e=nbWLQ5",
+    "status": "downloaded",
+    "filename": "3944.zip",
+    "rel_path": "downloads/34/3944.zip",
+    "size_bytes": 50741426,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/3944",
+    "nes": [
+      "923451",
+      "923576"
+    ],
+    "models": [
+      "DL3944(A)F"
+    ]
+  },
+  "35": {
+    "idx": 35,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LgkxZDrJ5avQxrSTC?e=4EGS39",
+    "status": "downloaded",
+    "filename": "2458.zip",
+    "rel_path": "downloads/35/2458.zip",
+    "size_bytes": 3730402,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/2458",
+    "nes": [
+      "923488",
+      "923781"
+    ],
+    "models": [
+      "LE2458(A)F"
+    ]
+  },
+  "36": {
+    "idx": 36,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lgk6Xpr4BfeoWu2V9?e=J8Tpn5",
+    "status": "downloaded",
+    "filename": "1958.zip",
+    "rel_path": "downloads/36/1958.zip",
+    "size_bytes": 3722594,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/1958",
+    "nes": [
+      "923497"
+    ],
+    "models": [
+      "LE1958(A)W"
+    ]
+  },
+  "37": {
+    "idx": 37,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LglBHuoiZu4lXE5oJ?e=3Fvvbj",
+    "status": "downloaded",
+    "filename": "OneDrive_2026-12-28.zip",
+    "rel_path": "downloads/37/OneDrive_2026-12-28.zip",
+    "size_bytes": 50741434,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/3244 old",
+    "nes": [
+      "923503"
+    ],
+    "models": [
+      "DL3244(A)W"
+    ]
+  },
+  "38": {
+    "idx": 38,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LgkhfGdRydgh6NWX_?e=tjbHD7",
+    "status": "downloaded",
+    "filename": "2971.zip",
+    "rel_path": "downloads/38/2971.zip",
+    "size_bytes": 49496244,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/2971",
+    "nes": [
+      "923530",
+      "923727"
+    ],
+    "models": [
+      "DL2971(B)W"
+    ]
+  },
+  "39": {
+    "idx": 39,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lgjw3R6nVsCl9pSbP?e=jXOv0a",
+    "status": "downloaded",
+    "filename": "3271.zip",
+    "rel_path": "downloads/39/3271.zip",
+    "size_bytes": 49496244,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/3271",
+    "nes": [
+      "923549",
+      "923736"
+    ],
+    "models": [
+      "DL3271(B)W"
+    ]
+  },
+  "40": {
+    "idx": 40,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LgjcYBIWK22ouCDS_?e=slc5K2",
+    "status": "downloaded",
+    "filename": "3971.zip",
+    "rel_path": "downloads/40/3971.zip",
+    "size_bytes": 49496244,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/3971",
+    "nes": [
+      "923558",
+      "923745"
+    ],
+    "models": [
+      "DL3971(B)F"
+    ]
+  },
+  "41": {
+    "idx": 41,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lg3BkxYnCuE0r5XAe?e=5f9bYH",
+    "status": "downloaded",
+    "filename": "1474acdc.zip",
+    "rel_path": "downloads/41/1474acdc.zip",
+    "size_bytes": 3509410,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/1474acdc",
+    "nes": [
+      "923567",
+      "924254"
+    ],
+    "models": [
+      "LE1474(A)W-AC/DC"
+    ]
+  },
+  "42": {
+    "idx": 42,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LgzCcL392WdT4BZea",
+    "status": "downloaded",
+    "filename": "KKSSUpgrade.bin",
+    "rel_path": "downloads/42/KKSSUpgrade.bin",
+    "size_bytes": 45563928,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/4058C PAINEL HM06/KKSSUpgrade.bin",
+    "nes": [
+      "923763",
+      "923861"
+    ],
+    "models": [
+      "LE4058(C)F"
+    ]
+  },
+  "43": {
+    "idx": 43,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LiEb5s0zBvTXa2BQS",
+    "status": "downloaded",
+    "filename": "563496 - SOFTW DL3244(A)W V2 panel V1.0.43_FLASH.zip",
+    "rel_path": "downloads/43/563496 - SOFTW DL3244(A)W V2 panel V1.0.43_FLASH.zip",
+    "size_bytes": 51249635,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/563496 - SOFTW DL3244(A)W V2 panel V1.0.43_FLASH.zip",
+    "nes": [
+      "923852"
+    ],
+    "models": [
+      "DL3244(A)W"
+    ]
+  },
+  "44": {
+    "idx": 44,
+    "url": "https://1drv.ms/f/s!AqeTTqFKjV2Lg24PcX_HxEWzVI9f",
+    "status": "downloaded",
+    "filename": "4844newversão.zip",
+    "rel_path": "downloads/44/4844newversão.zip",
+    "size_bytes": 45957318,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/4844newversão",
+    "nes": [
+      "923914"
+    ],
+    "models": [
+      "DL4844(A)F"
+    ]
+  },
+  "45": {
+    "idx": 45,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lh2nwke1j3WK8rOHS",
+    "status": "no_button"
+  },
+  "46": {
+    "idx": 46,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lh2wYdNPpZc0ZfpvO",
+    "status": "downloaded",
+    "filename": "3977_install_keypad_Ver1232.zip",
+    "rel_path": "downloads/46/3977_install_keypad_Ver1232.zip",
+    "size_bytes": 92992204,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/3977_install_keypad_Ver1232.zip",
+    "nes": [
+      "924030"
+    ],
+    "models": [
+      "DL3977I(A)"
+    ]
+  },
+  "47": {
+    "idx": 47,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LiA8C6KRXebd2cwCE",
+    "status": "downloaded",
+    "filename": "589129 - SOFTW DL32614061(A) V37.zip",
+    "rel_path": "downloads/47/589129 - SOFTW DL32614061(A) V37.zip",
+    "size_bytes": 145863282,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/589129 - SOFTW DL32614061(A) V37.zip",
+    "nes": [
+      "924049",
+      "924067"
+    ],
+    "models": [
+      "DL3261(A)W",
+      "DL4061(A)F"
+    ]
+  },
+  "48": {
+    "idx": 48,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LimP4_uUJPw9BeEOq?e=mi4ZSY",
+    "status": "downloaded",
+    "filename": "569178 – SW MAIN 32L2300 _32_SA1_617121.zip",
+    "rel_path": "downloads/48/569178 – SW MAIN 32L2300 _32_SA1_617121.zip",
+    "size_bytes": 42859382,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/569178 – SW MAIN 32L2300 _32_SA1_617121.zip",
+    "nes": [
+      "924129"
+    ],
+    "models": [
+      "32L2300"
+    ]
+  },
+  "49": {
+    "idx": 49,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lh3bRUD-0m4LqhROB",
+    "status": "downloaded",
+    "filename": "649662-SW 32L2400 V1-N02 VS.81 MB.20_72000421_prod. 926118.rar",
+    "rel_path": "downloads/49/649662-SW 32L2400 V1-N02 VS.81 MB.20_72000421_prod. 926118.rar",
+    "size_bytes": 112174993,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/649662-SW 32L2400 V1-N02 VS.81 MB.20_72000421_prod. 926118.rar",
+    "nes": [
+      "924263",
+      "924414",
+      "926118"
+    ],
+    "models": [
+      "32L2400",
+      "DL3245I(A)"
+    ]
+  },
+  "50": {
+    "idx": 50,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lh3PznrtTQk7pfIiW",
+    "status": "downloaded",
+    "filename": "KDL40MT626U(SmartLiteTV)_72000412_V2.0.82_USB.rar",
+    "rel_path": "downloads/50/KDL40MT626U(SmartLiteTV)_72000412_V2.0.82_USB.rar",
+    "size_bytes": 111675202,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/KDL40MT626U(SmartLiteTV)_72000412_V2.0.82_USB.rar",
+    "nes": [
+      "924272",
+      "924423",
+      "925137",
+      "926038"
+    ],
+    "models": [
+      "40L2400",
+      "DL4045I(A)"
+    ]
+  },
+  "51": {
+    "idx": 51,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lh3VpXv6wirER0q3h",
+    "status": "downloaded",
+    "filename": "KDL48MT626U(SmartLiteTV)_72000423_V2.0.82_USB.rar",
+    "rel_path": "downloads/51/KDL48MT626U(SmartLiteTV)_72000423_V2.0.82_USB.rar",
+    "size_bytes": 111645677,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/KDL48MT626U(SmartLiteTV)_72000423_V2.0.82_USB.rar",
+    "nes": [
+      "924281",
+      "924566",
+      "925119",
+      "925146",
+      "926074"
+    ],
+    "models": [
+      "48L2400",
+      "DL4845I(A)"
+    ]
+  },
+  "52": {
+    "idx": 52,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lh2q34cCP9HshY2xt",
+    "status": "downloaded",
+    "filename": "3975_install_keypad_Ver1231.zip",
+    "rel_path": "downloads/52/3975_install_keypad_Ver1231.zip",
+    "size_bytes": 92927151,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/3975_install_keypad_Ver1231.zip",
+    "nes": [
+      "924325"
+    ],
+    "models": [
+      "DL3975I(A)"
+    ]
+  },
+  "53": {
+    "idx": 53,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LhhuRrhuzbR3irxD4?e=bri5hQ",
+    "status": "downloaded",
+    "filename": "1945iversão46.zip",
+    "rel_path": "downloads/53/1945iversão46.zip",
+    "size_bytes": 94494918,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/1945iversão46",
+    "nes": [
+      "924478"
+    ],
+    "models": [
+      "LE1945I(A)"
+    ]
+  },
+  "54": {
+    "idx": 54,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LhlBFhKchBN9EW2ic?e=R7cRfO",
+    "status": "downloaded",
+    "filename": "OneDrive_2026-12-28.zip",
+    "rel_path": "downloads/54/OneDrive_2026-12-28.zip",
+    "size_bytes": 94494920,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/2445 versão 46",
+    "nes": [
+      "924487"
+    ],
+    "models": [
+      "LE2445I(A)"
+    ]
+  },
+  "55": {
+    "idx": 55,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lh3koLiLMY5LX2wK4",
+    "status": "downloaded",
+    "filename": "DL3945_924628_VS.80_MB.20.rar",
+    "rel_path": "downloads/55/DL3945_924628_VS.80_MB.20.rar",
+    "size_bytes": 112235716,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/DL3945_924628_VS.80_MB.20.rar",
+    "nes": [
+      "924628",
+      "925182"
+    ],
+    "models": [
+      "DL3945I(A)"
+    ]
+  },
+  "56": {
+    "idx": 56,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lh23SacKzuk2wwsZ_",
+    "status": "downloaded",
+    "filename": "1477_install_keypad_Ver1427.zip",
+    "rel_path": "downloads/56/1477_install_keypad_Ver1427.zip",
+    "size_bytes": 92640939,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/1477_install_keypad_Ver1427.zip",
+    "nes": [
+      "924771",
+      "925155"
+    ],
+    "models": [
+      "LE1477I(A)-AC/DC"
+    ]
+  },
+  "57": {
+    "idx": 57,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lh3AyB0QrK0UYjIWX",
+    "status": "downloaded",
+    "filename": "XXXXXX - SW 55L54000_72000533YTGK_V2.1.78_USB.rar",
+    "rel_path": "downloads/57/XXXXXX - SW 55L54000_72000533YTGK_V2.1.78_USB.rar",
+    "size_bytes": 133133490,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/XXXXXX - SW 55L54000_72000533YTGK_V2.1.78_USB.rar",
+    "nes": [
+      "924780",
+      "925217"
+    ],
+    "models": [
+      "55L5400"
+    ]
+  },
+  "58": {
+    "idx": 58,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lh28lGDeL391__3R5",
+    "status": "downloaded",
+    "filename": "48L5400_925208_924799_VS78_MB.15.rar",
+    "rel_path": "downloads/58/48L5400_925208_924799_VS78_MB.15.rar",
+    "size_bytes": 133152675,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/48L5400_925208_924799_VS78_MB.15.rar",
+    "nes": [
+      "924799",
+      "925208",
+      "926092"
+    ],
+    "models": [
+      "48L5400"
+    ]
+  },
+  "59": {
+    "idx": 59,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lh3ECs6jaok3iq2F0",
+    "status": "downloaded",
+    "filename": "649822 - SW 40L5400-HN02(72000757) VS.78  MB.15.rar",
+    "rel_path": "downloads/59/649822 - SW 40L5400-HN02(72000757) VS.78  MB.15.rar",
+    "size_bytes": 133137472,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/649822 - SW 40L5400-HN02(72000757) VS.78 MB.15.rar",
+    "nes": [
+      "924824",
+      "925191",
+      "926047"
+    ],
+    "models": [
+      "40L5400"
+    ]
+  },
+  "60": {
+    "idx": 60,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LimSTLTBF265eTJfc?e=LtaW6j",
+    "status": "downloaded",
+    "filename": "NE 588479 - SW LE1946-B04 VS.48  MB.14.zip",
+    "rel_path": "downloads/60/NE 588479 - SW LE1946-B04 VS.48  MB.14.zip",
+    "size_bytes": 93010316,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/NE 588479 - SW LE1946-B04 VS.48  MB.14.zip",
+    "nes": [
+      "924897"
+    ],
+    "models": [
+      "LE1946I(A)"
+    ]
+  },
+  "61": {
+    "idx": 61,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lhm6CsyydNaA-g5sh?e=vvcAGK",
+    "status": "downloaded",
+    "filename": "OneDrive_2026-12-28.zip",
+    "rel_path": "downloads/61/OneDrive_2026-12-28.zip",
+    "size_bytes": 113553608,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/2446 versão 81",
+    "nes": [
+      "924904",
+      "925173"
+    ],
+    "models": [
+      "LE2446I(A)"
+    ]
+  },
+  "62": {
+    "idx": 62,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lh37DQlz4xjF2o5G4",
+    "status": "downloaded",
+    "filename": "651177 - SW 65L8400-F2 VS.78(71002822) V2.1.78 MB.15.rar",
+    "rel_path": "downloads/62/651177 - SW 65L8400-F2 VS.78(71002822) V2.1.78 MB.15.rar",
+    "size_bytes": 132682458,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/651177 - SW 65L8400-F2 VS.78(71002822) V2.1.78 MB.15.rar",
+    "nes": [
+      "924977"
+    ],
+    "models": [
+      "65L8400"
+    ]
+  },
+  "63": {
+    "idx": 63,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lh3c3aUqnk5Nq4Rup",
+    "status": "downloaded",
+    "filename": "XXXXXX - SW 32L2400 V2-SFE1 VS.81MB.20 (painel LG ).rar",
+    "rel_path": "downloads/63/XXXXXX - SW 32L2400 V2-SFE1 VS.81MB.20 (painel LG ).rar",
+    "size_bytes": 112178984,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/XXXXXX - SW 32L2400 V2-SFE1 VS.81MB.20 (painel LG ).rar",
+    "nes": [
+      "924995",
+      "925128"
+    ],
+    "models": [
+      "32L2400"
+    ]
+  },
+  "64": {
+    "idx": 64,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lh2uKWKZZ0tk4SzFe",
+    "status": "downloaded",
+    "filename": "4077_install_keypad_Ver1239.zip",
+    "rel_path": "downloads/64/4077_install_keypad_Ver1239.zip",
+    "size_bytes": 92925929,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/4077_install_keypad_Ver1239.zip",
+    "nes": [
+      "925020"
+    ],
+    "models": [
+      "DL4077I(A)"
+    ]
+  },
+  "66": {
+    "idx": 66,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lh3xlmwbm4ppOgTpp",
+    "status": "downloaded",
+    "filename": "651168 - SW 49L7400-SGM1(72000442) VS.78  MB.15.rar",
+    "rel_path": "downloads/66/651168 - SW 49L7400-SGM1(72000442) VS.78  MB.15.rar",
+    "size_bytes": 132615828,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/651168 - SW 49L7400-SGM1(72000442) VS.78  MB.15.rar",
+    "nes": [
+      "925084",
+      "925734"
+    ],
+    "models": [
+      "49L7400"
+    ]
+  },
+  "67": {
+    "idx": 67,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lh32zdogbdPbvlKEj",
+    "status": "downloaded",
+    "filename": "XXXXXX - SW 55L7400_72000658YTK_V2.1.78_MB.15.rar",
+    "rel_path": "downloads/67/XXXXXX - SW 55L7400_72000658YTK_V2.1.78_MB.15.rar",
+    "size_bytes": 132633102,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/XXXXXX - SW 55L7400_72000658YTK_V2.1.78_MB.15.rar",
+    "nes": [
+      "925093",
+      "925752"
+    ],
+    "models": [
+      "55L7400"
+    ]
+  },
+  "68": {
+    "idx": 68,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LimVsX088h_KKD7E5?e=Ynd8ub",
+    "status": "downloaded",
+    "filename": "634053 - SW DL2443-N00 VS.51  MB.---.rar",
+    "rel_path": "downloads/68/634053 - SW DL2443-N00 VS.51  MB.---.rar",
+    "size_bytes": 3308479,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/634053 - SW DL2443-N00 VS.51  MB.---.rar",
+    "nes": [
+      "925707",
+      "926341"
+    ],
+    "models": [
+      "DL2443(A)W"
+    ]
+  },
+  "69": {
+    "idx": 69,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LiCMUIF9YX_WFX8L7?e=TRXj34",
+    "status": "downloaded",
+    "filename": "621389 - SW LE1473-TN03.2 V.008 USB.zip",
+    "rel_path": "downloads/69/621389 - SW LE1473-TN03.2 V.008 USB.zip",
+    "size_bytes": 23483239,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/621389 - SW LE1473-TN03.2 V.008 USB.zip",
+    "nes": [
+      "926029"
+    ],
+    "models": [
+      "LE1473(B)W"
+    ]
+  },
+  "70": {
+    "idx": 70,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LiAa2-_R8Fo0YgLJj",
+    "status": "downloaded",
+    "filename": "649591 – SW 32L1500-SFE1_LG VS.27MB.04_USB.rar",
+    "rel_path": "downloads/70/649591 – SW 32L1500-SFE1_LG VS.27MB.04_USB.rar",
+    "size_bytes": 57648150,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/649591 – SW 32L1500-SFE1_LG VS.27MB.04_USB.rar",
+    "nes": [
+      "926083"
+    ],
+    "models": [
+      "32L1500"
+    ]
+  },
+  "71": {
+    "idx": 71,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LiAhC0yl3SZHgkoyb",
+    "status": "downloaded",
+    "filename": "650551 - SW 40L1500-HN02 VS.28-MB.04_USB.rar",
+    "rel_path": "downloads/71/650551 - SW 40L1500-HN02 VS.28-MB.04_USB.rar",
+    "size_bytes": 57646758,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/650551 - SW 40L1500-HN02 VS.28-MB.04_USB.rar",
+    "nes": [
+      "926109",
+      "926207",
+      "926706",
+      "926715"
+    ],
+    "models": [
+      "40L1500",
+      "40L2500"
+    ]
+  },
+  "72": {
+    "idx": 72,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LiARw0yo9LzeOSbAd",
+    "status": "downloaded",
+    "filename": "649608 – SW DL3253-SFE1_LG VS.27MB.04_USB.rar",
+    "rel_path": "downloads/72/649608 – SW DL3253-SFE1_LG VS.27MB.04_USB.rar",
+    "size_bytes": 57648523,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/649608 – SW DL3253-SFE1_LG VS.27MB.04_USB.rar",
+    "nes": [
+      "926136"
+    ],
+    "models": [
+      "DL3253(A)W"
+    ]
+  },
+  "73": {
+    "idx": 73,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LiArWM37xP72J7QVH",
+    "status": "downloaded",
+    "filename": "649289 - SW 43L2500-SHA1 VS.81MB.17_USB.rar",
+    "rel_path": "downloads/73/649289 - SW 43L2500-SHA1 VS.81MB.17_USB.rar",
+    "size_bytes": 150524492,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/649289 - SW 43L2500-SHA1 VS.81MB.17_USB.rar",
+    "nes": [
+      "926225"
+    ],
+    "models": [
+      "43L2500"
+    ]
+  },
+  "74": {
+    "idx": 74,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LiAffX-z5YRXlWF0G",
+    "status": "downloaded",
+    "filename": "650542 - SW 32L1500-N80 _BOE VS.28MB.04_USB.rar",
+    "rel_path": "downloads/74/650542 - SW 32L1500-N80 _BOE VS.28MB.04_USB.rar",
+    "size_bytes": 57646508,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/650542 - SW 32L1500-N80 _BOE VS.28MB.04_USB.rar",
+    "nes": [
+      "926323",
+      "926724"
+    ],
+    "models": [
+      "32L1500"
+    ]
+  },
+  "75": {
+    "idx": 75,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LiAWq_Wl9y4_gMZhC",
+    "status": "downloaded",
+    "filename": "649270 - SW DL3253-N80_BOE VS.26MB.04_USB.rar",
+    "rel_path": "downloads/75/649270 - SW DL3253-N80_BOE VS.26MB.04_USB.rar",
+    "size_bytes": 56780940,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/649270 - SW DL3253-N80_BOE VS.26MB.04_USB.rar",
+    "nes": [
+      "926332",
+      "926733"
+    ],
+    "models": [
+      "DL3253(A)W"
+    ]
+  },
+  "76": {
+    "idx": 76,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LiF7_fL7SE-O-XCP3",
+    "status": "downloaded",
+    "filename": "SW 48_55S4700 V038.rar",
+    "rel_path": "downloads/76/SW 48_55S4700 V038.rar",
+    "size_bytes": 159115570,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/SW 48_55S4700 V038.rar",
+    "nes": [
+      "926742"
+    ],
+    "models": [
+      "L48S4700FS"
+    ]
+  },
+  "77": {
+    "idx": 77,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LgWIvUEPNcD1hU_16?e=CWmUHa",
+    "status": "downloaded",
+    "filename": "5552new.zip",
+    "rel_path": "downloads/77/5552new.zip",
+    "size_bytes": 97591478,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/5552new",
+    "nes": [
+      "920560"
+    ],
+    "models": [
+      "LE5552(A)I"
+    ]
+  },
+  "78": {
+    "idx": 78,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LgVwKK7fwLnsbmdwl?e=OBf7A5",
+    "status": "downloaded",
+    "filename": "4652i92.zip",
+    "rel_path": "downloads/78/4652i92.zip",
+    "size_bytes": 97525942,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/4652i92",
+    "nes": [
+      "920579"
+    ],
+    "models": [
+      "LE4652(A)I"
+    ]
+  },
+  "79": {
+    "idx": 79,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lg3vPcBLsQQTN-L0L?e=DPMCTh",
+    "status": "downloaded",
+    "filename": "46wl800.zip",
+    "rel_path": "downloads/79/46wl800.zip",
+    "size_bytes": 59123884,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/46wl800",
+    "nes": [
+      "921088",
+      "921097"
+    ],
+    "models": [
+      "46WL800(A)I3D",
+      "55WL800I3D"
+    ]
+  },
+  "80": {
+    "idx": 80,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2Lg19WjxlIDq_G_Rg5?e=b4TaR4",
+    "status": "downloaded",
+    "filename": "65wl800.zip",
+    "rel_path": "downloads/80/65wl800.zip",
+    "size_bytes": 8839872,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/65wl800",
+    "nes": [
+      "921104"
+    ],
+    "models": [
+      "65WL800I3D"
+    ]
+  },
+  "81": {
+    "idx": 81,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LiAHlUQG1XU-a8uS-",
+    "status": "downloaded",
+    "filename": "KDL32RS97UN_LE3252(A)i_AN01_V1.0.95_NEW_YOUTUBE.rar",
+    "rel_path": "downloads/81/KDL32RS97UN_LE3252(A)i_AN01_V1.0.95_NEW_YOUTUBE.rar",
+    "size_bytes": 98391844,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/KDL32RS97UN_LE3252(A)i_AN01_V1.0.95_NEW_YOUTUBE.rar",
+    "nes": [
+      "921621"
+    ],
+    "models": [
+      "LE3252I(A)"
+    ]
+  },
+  "82": {
+    "idx": 82,
+    "url": "https://1drv.ms/u/s!AqeTTqFKjV2LiAKveNX6r6tFbmqE",
+    "status": "downloaded",
+    "filename": "KDL40RS97UN_LE4052(A)i_HM13_V1.0.95_NEW_YOUTUBE.rar",
+    "rel_path": "downloads/82/KDL40RS97UN_LE4052(A)i_HM13_V1.0.95_NEW_YOUTUBE.rar",
+    "size_bytes": 98385194,
+    "odPath": "/personal/8b5d8d4aa14e93a7/Documents/KDL40RS97UN_LE4052(A)i_HM13_V1.0.95_NEW_YOUTUBE.rar",
+    "nes": [
+      "921649"
+    ],
+    "models": [
+      "LE4052I(A)"
+    ]
+  }
+}

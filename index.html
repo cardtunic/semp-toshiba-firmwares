@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Semp Toshiba — Softwares de Fábrica (Firmwares)</title>
+  <meta name="description" content="Busque firmwares originais de fábrica para TVs Semp Toshiba por número de série (NE), modelo ou nome do arquivo USB. Download direto e verificação SHA-256." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">ST</div>
+        <div>
+          <h1>Semp Toshiba · Firmwares de Fábrica</h1>
+          <p class="subtitle">Consulta rápida por número de série (NE) ou modelo com download direto e instruções USB.</p>
+        </div>
+      </div>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Alternar tema claro/escuro" title="Alternar tema">
+        <span id="theme-icon" aria-hidden="true">◐</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="warning-banner" role="note">
+      <strong>Atenção antes de atualizar:</strong> sempre confirme os <strong>6 primeiros dígitos do número de série (NE)</strong> na etiqueta traseira da TV e verifique o checksum <code>SHA-256</code>. Usar o software de outro painel/lote pode causar travamento ou imagem invertida. Utilize um pendrive formatado em <strong>FAT32</strong> com o arquivo na raiz (exatamente com o nome indicado).
+    </section>
+
+    <section class="search-panel" aria-label="Busca de firmware">
+      <div class="search-row">
+        <label for="search-input" class="sr-only">Buscar por NE, número de série ou modelo</label>
+        <input
+          id="search-input"
+          type="search"
+          autocomplete="off"
+          spellcheck="false"
+          placeholder="Digite o NE (ex: 923861), número de série completo ou modelo (ex: LE4058, 32L2300)..."
+          autofocus
+        />
+        <button id="clear-btn" class="ghost-btn" type="button" hidden>Limpar</button>
+      </div>
+
+      <div class="filters-row">
+        <div class="chips" id="status-chips" role="group" aria-label="Filtrar por disponibilidade">
+          <button type="button" class="chip active" data-filter="all">Todos</button>
+          <button type="button" class="chip" data-filter="available">Com download</button>
+          <button type="button" class="chip" data-filter="unavailable">Indisponíveis</button>
+        </div>
+
+        <label class="select-wrap" for="usb-filter">
+          <span class="sr-only">Filtrar por arquivo USB</span>
+          <select id="usb-filter">
+            <option value="">Todos os arquivos USB</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="stats-bar" id="stats-bar" aria-live="polite">Carregando catálogo...</div>
+    </section>
+
+    <section id="results" class="results-grid" aria-live="polite"></section>
+
+    <div id="empty-state" class="empty-state" hidden>
+      <p><strong>Nenhum firmware encontrado</strong> para a sua busca.</p>
+      <p class="muted">Dica: informe apenas os 6 primeiros dígitos da etiqueta traseira (NE) ou parte do modelo (ex: <code>DL3271</code>).</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Catálogo compilado a partir da planilha <em>Semp Toshiba — Softwares Fábrica</em>. Arquivos armazenados com checksum SHA-256 para conferência de integridade.</p>
+      <p class="muted" id="meta-line"></p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

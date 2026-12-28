@@ -1,0 +1,11 @@
+# Large firmware binaries belong in GitHub Releases, never in Git history
+downloads/
+release-assets/
+*.bin
+*.img
+*.pkg
+*.rar
+*.zip
+*.7z
+__pycache__/
+.DS_Store
